@@ -1,0 +1,10 @@
+
+div{
+    background-color: lightblue;
+    height: 400px;
+    width:auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
